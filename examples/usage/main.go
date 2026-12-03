@@ -22,15 +22,15 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/example/pricing-engine"
-	"github.com/example/pricing-engine/campaign"
-	"github.com/example/pricing-engine/coupon"
-	"github.com/example/pricing-engine/discount"
-	"github.com/example/pricing-engine/event"
-	"github.com/example/pricing-engine/money"
-	"github.com/example/pricing-engine/policy"
-	"github.com/example/pricing-engine/quote"
-	"github.com/example/pricing-engine/tariff"
+	"github.com/skryldev/pricing-engine"
+	"github.com/skryldev/pricing-engine/campaign"
+	"github.com/skryldev/pricing-engine/coupon"
+	"github.com/skryldev/pricing-engine/discount"
+	"github.com/skryldev/pricing-engine/event"
+	"github.com/skryldev/pricing-engine/money"
+	"github.com/skryldev/pricing-engine/policy"
+	"github.com/skryldev/pricing-engine/quote"
+	"github.com/skryldev/pricing-engine/tariff"
 )
 
 // --- helpers. In production these panics never fire: every input comes from
